@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.csv
+*.xlsx
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+.env
+.DS_Store
