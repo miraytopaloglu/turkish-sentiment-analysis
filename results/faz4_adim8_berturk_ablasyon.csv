@@ -1,0 +1,4 @@
+Model,Ön İşleme,En İyi Epoch,Val Macro F1,Test Acc,Test Macro P,Test Macro R,Test Macro F1,Test Weighted F1,F1 (-1),F1 (0),F1 (1),Eğitim (sn),Çıkarım (ms/1k),Boyut (MB)
+BERTurk_raw_text,Ham Tweet (raw_text),4,0.8213,0.8087,0.8078,0.8059,0.8066,0.8085,0.836,0.7772,0.8066,481.37,1069.21,421.98
+BERTurk_light_clean,Hafif Temizlik (light_clean),3,0.8175,0.8082,0.8082,0.8066,0.8065,0.8083,0.8353,0.7879,0.7964,481.61,1062.96,421.98
+BERTurk_refined_clean,Rafine Temizlik (refined_clean),3,0.8094,0.7965,0.7968,0.7932,0.7942,0.7965,0.8304,0.7578,0.7944,480.37,780.37,421.98

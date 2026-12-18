@@ -1,0 +1,35 @@
+{
+  "ComplementNB": {
+    "alpha": 0.5,
+    "norm": false
+  },
+  "MultinomialNB": {
+    "alpha": 0.25
+  },
+  "LinearSVC": {
+    "C": 0.25,
+    "class_weight": null,
+    "random_state": 42,
+    "max_iter": 3000
+  },
+  "LogisticRegression": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "RandomForest": {
+    "n_estimators": 150,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "class_weight": null,
+    "n_jobs": -1,
+    "random_state": 42
+  },
+  "KNN_Cosine": {
+    "n_neighbors": 21,
+    "weights": "distance",
+    "metric": "cosine",
+    "n_jobs": -1
+  }
+}

@@ -1,0 +1,64 @@
+Temsil,Öznitelik Sayısı,Model,Val Acc,Val Macro F1,Süre (sn)
+BoW (1-gram),18991,Naive Bayes (MNB),0.6936,0.688,0.03
+BoW (1-gram),18991,Naive Bayes (ComplementNB),0.708,0.7012,0.04
+BoW (1-gram),18991,SVM (LinearSVC),0.6886,0.6859,3.76
+BoW (1-gram),18991,Logistic Regression,0.7197,0.7176,5.85
+BoW (1-gram),18991,Random Forest,0.711,0.7103,42.73
+BoW (1-gram),18991,"K-NN (Sparse Cosine, k=5)",0.5828,0.5736,1.87
+BoW (1-gram),18991,"K-NN (SVD-100 Cosine, k=5)",0.539,0.532,2.01
+BoW (2-gram),16479,Naive Bayes (MNB),0.5944,0.5797,0.01
+BoW (2-gram),16479,Naive Bayes (ComplementNB),0.5969,0.587,0.01
+BoW (2-gram),16479,SVM (LinearSVC),0.5624,0.5515,0.78
+BoW (2-gram),16479,Logistic Regression,0.5897,0.5793,2.56
+BoW (2-gram),16479,Random Forest,0.5683,0.5557,56.47
+BoW (2-gram),16479,"K-NN (Sparse Cosine, k=5)",0.5358,0.5368,1.93
+BoW (2-gram),16479,"K-NN (SVD-100 Cosine, k=5)",0.5147,0.5169,1.56
+BoW (1-2 gram),30000,Naive Bayes (MNB),0.7023,0.697,0.01
+BoW (1-2 gram),30000,Naive Bayes (ComplementNB),0.7107,0.7049,0.01
+BoW (1-2 gram),30000,SVM (LinearSVC),0.7008,0.6984,2.53
+BoW (1-2 gram),30000,Logistic Regression,0.7204,0.7183,6.61
+BoW (1-2 gram),30000,Random Forest,0.7102,0.71,51.06
+BoW (1-2 gram),30000,"K-NN (Sparse Cosine, k=5)",0.6066,0.6003,1.89
+BoW (1-2 gram),30000,"K-NN (SVD-100 Cosine, k=5)",0.5417,0.5339,1.62
+BoW (1-3 gram),30000,Naive Bayes (MNB),0.7023,0.6972,0.01
+BoW (1-3 gram),30000,Naive Bayes (ComplementNB),0.7127,0.707,0.01
+BoW (1-3 gram),30000,SVM (LinearSVC),0.7,0.6977,3.91
+BoW (1-3 gram),30000,Logistic Regression,0.7222,0.7199,4.5
+BoW (1-3 gram),30000,Random Forest,0.713,0.7127,51.38
+BoW (1-3 gram),30000,"K-NN (Sparse Cosine, k=5)",0.6021,0.5954,2.14
+BoW (1-3 gram),30000,"K-NN (SVD-100 Cosine, k=5)",0.5445,0.5366,2.14
+TF-IDF (1-gram),18991,Naive Bayes (MNB),0.7025,0.6948,0.01
+TF-IDF (1-gram),18991,Naive Bayes (ComplementNB),0.7142,0.7092,0.01
+TF-IDF (1-gram),18991,SVM (LinearSVC),0.7112,0.7092,0.23
+TF-IDF (1-gram),18991,Logistic Regression,0.7199,0.7175,3.51
+TF-IDF (1-gram),18991,Random Forest,0.704,0.7037,37.2
+TF-IDF (1-gram),18991,"K-NN (Sparse Cosine, k=5)",0.6195,0.6034,2.31
+TF-IDF (1-gram),18991,"K-NN (SVD-100 Cosine, k=5)",0.5698,0.5654,2.04
+TF-IDF (2-gram),16479,Naive Bayes (MNB),0.5964,0.5816,0.01
+TF-IDF (2-gram),16479,Naive Bayes (ComplementNB),0.5924,0.5824,0.01
+TF-IDF (2-gram),16479,SVM (LinearSVC),0.5713,0.561,0.25
+TF-IDF (2-gram),16479,Logistic Regression,0.5912,0.5792,2.23
+TF-IDF (2-gram),16479,Random Forest,0.5785,0.5644,51.34
+TF-IDF (2-gram),16479,"K-NN (Sparse Cosine, k=5)",0.5234,0.5233,1.95
+TF-IDF (2-gram),16479,"K-NN (SVD-100 Cosine, k=5)",0.5102,0.5126,2.12
+TF-IDF (1-2 gram),30000,Naive Bayes (MNB),0.7048,0.6975,0.01
+TF-IDF (1-2 gram),30000,Naive Bayes (ComplementNB),0.7207,0.7157,0.01
+TF-IDF (1-2 gram),30000,SVM (LinearSVC),0.7209,0.7193,0.25
+TF-IDF (1-2 gram),30000,Logistic Regression,0.7311,0.7292,3.65
+TF-IDF (1-2 gram),30000,Random Forest,0.7043,0.7038,47.2
+TF-IDF (1-2 gram),30000,"K-NN (Sparse Cosine, k=5)",0.6233,0.6129,1.9
+TF-IDF (1-2 gram),30000,"K-NN (SVD-100 Cosine, k=5)",0.5567,0.5527,1.8
+TF-IDF (1-3 gram),30000,Naive Bayes (MNB),0.707,0.7003,0.01
+TF-IDF (1-3 gram),30000,Naive Bayes (ComplementNB),0.7261,0.7219,0.01
+TF-IDF (1-3 gram),30000,SVM (LinearSVC),0.7222,0.7205,0.24
+TF-IDF (1-3 gram),30000,Logistic Regression,0.7279,0.7259,4.06
+TF-IDF (1-3 gram),30000,Random Forest,0.7023,0.7019,46.78
+TF-IDF (1-3 gram),30000,"K-NN (Sparse Cosine, k=5)",0.6257,0.6173,1.86
+TF-IDF (1-3 gram),30000,"K-NN (SVD-100 Cosine, k=5)",0.5569,0.5532,1.58
+TF-IDF Word(1-2)+Char(3-5),60000,Naive Bayes (MNB),0.7299,0.7261,0.03
+TF-IDF Word(1-2)+Char(3-5),60000,Naive Bayes (ComplementNB),0.7368,0.7333,0.03
+TF-IDF Word(1-2)+Char(3-5),60000,SVM (LinearSVC),0.7485,0.7474,2.05
+TF-IDF Word(1-2)+Char(3-5),60000,Logistic Regression,0.756,0.7552,9.32
+TF-IDF Word(1-2)+Char(3-5),60000,Random Forest,0.7473,0.747,46.39
+TF-IDF Word(1-2)+Char(3-5),60000,"K-NN (Sparse Cosine, k=5)",0.6471,0.636,4.27
+TF-IDF Word(1-2)+Char(3-5),60000,"K-NN (SVD-100 Cosine, k=5)",0.624,0.6239,1.74

@@ -3,6 +3,8 @@ __pycache__/
 .ipynb_checkpoints/
 *.csv
 *.xlsx
+*.npy
+*.joblib
 *.pt
 *.pth
 *.bin
@@ -10,5 +12,5 @@ __pycache__/
 *.h5
 .env
 .DS_Store
-
 !results/*.csv
+!results/*.json

@@ -1,0 +1,91 @@
+﻿Sınıf,Tür,Sıra,Öznitelik,Ağırlık
+Negatif,Kelime N-gram,1,korkuyorum,2.0179
+Negatif,Kelime N-gram,2,amk,1.9603
+Negatif,Kelime N-gram,3,kabus,1.7013
+Negatif,Kelime N-gram,4,ürkütücü,1.69
+Negatif,Kelime N-gram,5,mutsuzum,1.6578
+Negatif,Kelime N-gram,6,sokam,1.6329
+Negatif,Kelime N-gram,7,özledim,1.5991
+Negatif,Kelime N-gram,8,üzülüyorum,1.5982
+Negatif,Kelime N-gram,9,pezevenk,1.5624
+Negatif,Kelime N-gram,10,yoruldum,1.5581
+Negatif,Kelime N-gram,11,irkildim,1.5341
+Negatif,Kelime N-gram,12,domal,1.5204
+Negatif,Kelime N-gram,13,götlek,1.5111
+Negatif,Kelime N-gram,14,gerzek,1.4943
+Negatif,Kelime N-gram,15,sikem,1.4876
+Negatif,Karakter N-gram,1, sik,2.5212
+Negatif,Karakter N-gram,2,sik,2.1328
+Negatif,Karakter N-gram,3, si,2.0478
+Negatif,Karakter N-gram,4, öl,1.5297
+Negatif,Karakter N-gram,5, göt,1.4599
+Negatif,Karakter N-gram,6,göt,1.4599
+Negatif,Karakter N-gram,7,sok,1.3603
+Negatif,Karakter N-gram,8,sinir,1.3316
+Negatif,Karakter N-gram,9, sok,1.3308
+Negatif,Karakter N-gram,10, sini,1.2699
+Negatif,Karakter N-gram,11, am,1.2619
+Negatif,Karakter N-gram,12,zek,1.0949
+Negatif,Karakter N-gram,13, ağ,1.0747
+Negatif,Karakter N-gram,14,siz,1.0702
+Negatif,Karakter N-gram,15,inir,1.0512
+Nötr,Kelime N-gram,1,00,5.6966
+Nötr,Kelime N-gram,2,saat,1.8165
+Nötr,Kelime N-gram,3,30,1.764
+Nötr,Kelime N-gram,4,00 da,1.6372
+Nötr,Kelime N-gram,5,mutlu,1.4797
+Nötr,Kelime N-gram,6,00 de,1.4285
+Nötr,Kelime N-gram,7,hayal,1.4273
+Nötr,Kelime N-gram,8,yalnız,1.398
+Nötr,Kelime N-gram,9,karanlıkta,1.3812
+Nötr,Kelime N-gram,10,karanlık,1.3186
+Nötr,Kelime N-gram,11,umut,1.2792
+Nötr,Kelime N-gram,12,00 kadar,1.2766
+Nötr,Kelime N-gram,13,ölmek,1.268
+Nötr,Kelime N-gram,14,gece,1.1687
+Nötr,Kelime N-gram,15,ölüm,1.1585
+Nötr,Karakter N-gram,1,sev,3.3918
+Nötr,Karakter N-gram,2, sev,3.0662
+Nötr,Karakter N-gram,3,yal,2.5059
+Nötr,Karakter N-gram,4,hayal,2.2155
+Nötr,Karakter N-gram,5,.. ,2.1198
+Nötr,Karakter N-gram,6,ayal,1.9824
+Nötr,Karakter N-gram,7, se,1.9807
+Nötr,Karakter N-gram,8,ork,1.8288
+Nötr,Karakter N-gram,9,kork,1.743
+Nötr,Karakter N-gram,10,üzü,1.5972
+Nötr,Karakter N-gram,11, kork,1.5966
+Nötr,Karakter N-gram,12,ölüm,1.5795
+Nötr,Karakter N-gram,13,...,1.5652
+Nötr,Karakter N-gram,14, ölüm,1.5189
+Nötr,Karakter N-gram,15,:00,1.4994
+Pozitif,Kelime N-gram,1,mutluyum,2.6471
+Pozitif,Kelime N-gram,2,00 00,2.165
+Pozitif,Kelime N-gram,3,seviyorum,1.836
+Pozitif,Kelime N-gram,4,sık,1.4056
+Pozitif,Kelime N-gram,5,00 mutlu,1.3448
+Pozitif,Kelime N-gram,6,her zaman,1.3326
+Pozitif,Kelime N-gram,7,güldüm,1.2158
+Pozitif,Kelime N-gram,8,makyaj,1.196
+Pozitif,Kelime N-gram,9,00 seni,1.1804
+Pozitif,Kelime N-gram,10,sevinçliyim,1.099
+Pozitif,Kelime N-gram,11,evli,1.0885
+Pozitif,Kelime N-gram,12,düğün,1.0706
+Pozitif,Kelime N-gram,13,yi ki,1.0427
+Pozitif,Kelime N-gram,14,bela,1.0091
+Pozitif,Kelime N-gram,15,çok sevdim,1.0022
+Pozitif,Karakter N-gram,1, gü,1.2561
+Pozitif,Karakter N-gram,2,luyum,1.1096
+Pozitif,Karakter N-gram,3,luyu,1.0343
+Pozitif,Karakter N-gram,4, gül,0.9689
+Pozitif,Karakter N-gram,5,tluyu,0.8858
+Pozitif,Karakter N-gram,6,gül,0.8821
+Pozitif,Karakter N-gram,7, ta,0.8464
+Pozitif,Karakter N-gram,8,arıl,0.7869
+Pozitif,Karakter N-gram,9,mmm,0.7353
+Pozitif,Karakter N-gram,10,viyo,0.7295
+Pozitif,Karakter N-gram,11,eviyo,0.7295
+Pozitif,Karakter N-gram,12,rik,0.7182
+Pozitif,Karakter N-gram,13,canl,0.712
+Pozitif,Karakter N-gram,14, iyi,0.7084
+Pozitif,Karakter N-gram,15, iy,0.6935

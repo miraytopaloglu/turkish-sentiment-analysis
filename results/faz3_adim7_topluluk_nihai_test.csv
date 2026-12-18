@@ -1,0 +1,3 @@
+Model,Detay,CV Acc (Ort±Std),CV Macro F1 (Ort±Std),Val Macro F1,Test Acc,Test Macro P,Test Macro R,Test Macro F1,Test Weighted F1,F1 (-1),F1 (0),F1 (1),Eğitim (sn),Çıkarım (ms/1k),Boyut (MB)
+Stacking_Best,"Stacking (Tam 60k, meta C=1.0)",0.7701 ± 0.0066,0.7701 ± 0.0067,0.7779,0.7898,0.7908,0.7908,0.7894,0.79,0.7988,0.7836,0.7858,266.12,449.4,120.1
+Voting_Best,Voting_Soft_Esit (SVC+LR+RF+CNB),0.7611 ± 0.0053,0.7605 ± 0.0053,0.7738,0.7819,0.7838,0.7831,0.7812,0.782,0.7929,0.7788,0.772,82.43,276.65,120.1

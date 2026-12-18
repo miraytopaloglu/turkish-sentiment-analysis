@@ -1,0 +1,16 @@
+Ön İşleme,Sütun,Model,Val Acc,Val Macro F1,Süre (sn)
+Eski Temizlik (old_full_clean),old_full_clean,Naive Bayes (MNB),0.6978,0.6905,0.01
+Eski Temizlik (old_full_clean),old_full_clean,SVM (LinearSVC),0.7025,0.7,0.36
+Eski Temizlik (old_full_clean),old_full_clean,Logistic Regression,0.7152,0.7126,4.58
+Eski Temizlik (old_full_clean),old_full_clean,Random Forest,0.7043,0.7027,58.53
+Eski Temizlik (old_full_clean),old_full_clean,"K-NN (Cosine, k=5)",0.6223,0.6084,1.71
+Rafine Temizlik (refined_clean),refined_clean,Naive Bayes (MNB),0.6993,0.6922,0.01
+Rafine Temizlik (refined_clean),refined_clean,SVM (LinearSVC),0.709,0.7067,0.25
+Rafine Temizlik (refined_clean),refined_clean,Logistic Regression,0.7189,0.7163,2.81
+Rafine Temizlik (refined_clean),refined_clean,Random Forest,0.7005,0.6982,53.91
+Rafine Temizlik (refined_clean),refined_clean,"K-NN (Cosine, k=5)",0.623,0.6092,1.75
+Hafif Temizlik (light_clean),light_clean,Naive Bayes (MNB),0.7048,0.6975,0.01
+Hafif Temizlik (light_clean),light_clean,SVM (LinearSVC),0.7209,0.7193,0.26
+Hafif Temizlik (light_clean),light_clean,Logistic Regression,0.7311,0.7292,3.22
+Hafif Temizlik (light_clean),light_clean,Random Forest,0.7043,0.7038,47.74
+Hafif Temizlik (light_clean),light_clean,"K-NN (Cosine, k=5)",0.6233,0.6129,2.18

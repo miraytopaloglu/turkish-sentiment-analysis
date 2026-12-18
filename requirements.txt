@@ -6,3 +6,6 @@ nltk
 torch
 transformers
 accelerate
+matplotlib
+seaborn
+joblib

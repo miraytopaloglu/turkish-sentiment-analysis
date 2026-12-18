@@ -1,0 +1,4 @@
+Model,Önce Test Acc,Sonra Test Acc,Önce Macro F1,Sonra Macro F1,Fark (Genel),Önce TL M-F1,Sonra TL M-F1,Fark (3-Sınıf TL),McNemar p
+LogisticRegression,0.7657,0.7617,0.7651,0.7609,-0.0041,0.5645,0.5799,0.0154,0.3097
+Stacking_Best,0.7898,0.7779,0.7894,0.7774,-0.012,0.6006,0.5875,-0.0131,0.0036
+BERTurk_light_clean,0.8082,0.7948,0.8065,0.7925,-0.014,0.6483,0.641,-0.0073,0.0023

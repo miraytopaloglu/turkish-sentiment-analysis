@@ -1,0 +1,11 @@
+Grup,Kurgu,Val Acc,Val Macro F1,Süre (sn)
+Stacking,"Stacking (Tam 60k, meta C=1.0)",0.7783,0.7779,249.87
+Stacking,"Stacking (Tam 60k, meta C=0.5)",0.7778,0.7775,246.06
+Stacking,"Stacking (İç Chi2 k=25000, meta C=1.0)",0.7756,0.7754,168.6
+Voting,Voting_Soft_Esit (SVC+LR+RF+CNB),0.7744,0.7738,0.0
+Voting,"Voting_Soft_Agirlikli [2,2,1,1] (4M)",0.7699,0.7694,0.0
+Voting,"Voting_Soft_Agirlikli [3,3,2,1] (4M)",0.7696,0.7692,0.0
+Voting,Voting_Soft_Esit (SVC+LR+RF),0.7686,0.7683,0.0
+Voting,"Voting_Soft_Agirlikli [2,2,2] (3M)",0.7657,0.7653,0.0
+Voting,"Voting_Soft_Agirlikli [2,2,1] (3M)",0.7649,0.7646,0.0
+Voting,Voting_Hard (SVC+LR+RF),0.7619,0.7615,0.0

@@ -1,0 +1,52 @@
+Model,Parametreler,Val Acc,Val Macro F1,Süre (sn)
+ComplementNB,"{""alpha"": 0.5, ""norm"": false}",0.7386,0.7354,0.07
+ComplementNB,"{""alpha"": 1.0, ""norm"": false}",0.7368,0.7333,0.1
+ComplementNB,"{""alpha"": 0.25, ""norm"": false}",0.7358,0.7325,0.09
+ComplementNB,"{""alpha"": 0.5, ""norm"": true}",0.7358,0.732,0.06
+ComplementNB,"{""alpha"": 0.1, ""norm"": false}",0.7343,0.7307,0.05
+ComplementNB,"{""alpha"": 1.0, ""norm"": true}",0.7351,0.7304,0.1
+ComplementNB,"{""alpha"": 2.0, ""norm"": false}",0.7338,0.7301,0.1
+ComplementNB,"{""alpha"": 0.25, ""norm"": true}",0.7311,0.7274,0.09
+ComplementNB,"{""alpha"": 0.1, ""norm"": true}",0.7261,0.7226,0.1
+ComplementNB,"{""alpha"": 2.0, ""norm"": true}",0.7266,0.72,0.1
+KNN_Cosine,"{""n_neighbors"": 21, ""weights"": ""distance"", ""metric"": ""cosine""}",0.701,0.6935,4.3
+KNN_Cosine,"{""n_neighbors"": 15, ""weights"": ""distance"", ""metric"": ""cosine""}",0.6918,0.684,5.19
+KNN_Cosine,"{""n_neighbors"": 21, ""weights"": ""uniform"", ""metric"": ""cosine""}",0.6891,0.6807,4.72
+KNN_Cosine,"{""n_neighbors"": 11, ""weights"": ""distance"", ""metric"": ""cosine""}",0.6804,0.6716,4.31
+KNN_Cosine,"{""n_neighbors"": 15, ""weights"": ""uniform"", ""metric"": ""cosine""}",0.6764,0.6671,4.29
+KNN_Cosine,"{""n_neighbors"": 7, ""weights"": ""distance"", ""metric"": ""cosine""}",0.6745,0.666,4.28
+KNN_Cosine,"{""n_neighbors"": 11, ""weights"": ""uniform"", ""metric"": ""cosine""}",0.6672,0.6574,5.78
+KNN_Cosine,"{""n_neighbors"": 5, ""weights"": ""distance"", ""metric"": ""cosine""}",0.6578,0.6493,5.96
+KNN_Cosine,"{""n_neighbors"": 7, ""weights"": ""uniform"", ""metric"": ""cosine""}",0.6588,0.6481,4.28
+KNN_Cosine,"{""n_neighbors"": 5, ""weights"": ""uniform"", ""metric"": ""cosine""}",0.6471,0.636,4.33
+KNN_Cosine,"{""n_neighbors"": 3, ""weights"": ""distance"", ""metric"": ""cosine""}",0.6379,0.6286,4.21
+KNN_Cosine,"{""n_neighbors"": 3, ""weights"": ""uniform"", ""metric"": ""cosine""}",0.6295,0.6171,5.72
+LinearSVC,"{""C"": 0.25, ""class_weight"": null}",0.7642,0.7635,1.23
+LinearSVC,"{""C"": 0.25, ""class_weight"": ""balanced""}",0.7607,0.7603,1.27
+LinearSVC,"{""C"": 0.1, ""class_weight"": ""balanced""}",0.7597,0.7594,0.97
+LinearSVC,"{""C"": 0.1, ""class_weight"": null}",0.7589,0.7583,1.01
+LinearSVC,"{""C"": 0.5, ""class_weight"": null}",0.7582,0.7572,1.18
+LinearSVC,"{""C"": 0.5, ""class_weight"": ""balanced""}",0.7562,0.7553,1.23
+LinearSVC,"{""C"": 1.0, ""class_weight"": ""balanced""}",0.7485,0.7475,2.06
+LinearSVC,"{""C"": 1.0, ""class_weight"": null}",0.7485,0.7474,1.8
+LinearSVC,"{""C"": 2.0, ""class_weight"": ""balanced""}",0.7346,0.7334,2.85
+LinearSVC,"{""C"": 2.0, ""class_weight"": null}",0.7326,0.7314,3.79
+LogisticRegression,"{""C"": 1.0, ""class_weight"": ""balanced""}",0.7597,0.7593,6.87
+LogisticRegression,"{""C"": 2.0, ""class_weight"": ""balanced""}",0.7589,0.7585,13.94
+LogisticRegression,"{""C"": 2.0, ""class_weight"": null}",0.7587,0.7578,15.54
+LogisticRegression,"{""C"": 5.0, ""class_weight"": null}",0.7587,0.7577,14.97
+LogisticRegression,"{""C"": 5.0, ""class_weight"": ""balanced""}",0.7562,0.7555,18.19
+LogisticRegression,"{""C"": 1.0, ""class_weight"": null}",0.756,0.7552,9.84
+LogisticRegression,"{""C"": 0.5, ""class_weight"": null}",0.7545,0.7537,7.49
+LogisticRegression,"{""C"": 0.5, ""class_weight"": ""balanced""}",0.754,0.7537,10.14
+LogisticRegression,"{""C"": 10.0, ""class_weight"": ""balanced""}",0.754,0.7532,18.01
+LogisticRegression,"{""C"": 10.0, ""class_weight"": null}",0.7525,0.7515,17.98
+MultinomialNB,"{""alpha"": 0.25}",0.7343,0.7319,0.11
+MultinomialNB,"{""alpha"": 0.5}",0.7343,0.7318,0.14
+MultinomialNB,"{""alpha"": 0.1}",0.7304,0.7279,0.07
+MultinomialNB,"{""alpha"": 1.0}",0.7299,0.7261,0.06
+MultinomialNB,"{""alpha"": 2.0}",0.7259,0.7198,0.06
+RandomForest,"{""n_estimators"": 150, ""max_depth"": null, ""min_samples_leaf"": 1, ""class_weight"": null}",0.747,0.747,70.14
+RandomForest,"{""n_estimators"": 200, ""max_depth"": null, ""min_samples_leaf"": 2, ""class_weight"": ""balanced_subsample""}",0.7453,0.7453,64.24
+RandomForest,"{""n_estimators"": 200, ""max_depth"": null, ""min_samples_leaf"": 2, ""class_weight"": null}",0.7418,0.7419,63.04
+RandomForest,"{""n_estimators"": 200, ""max_depth"": 80, ""min_samples_leaf"": 1, ""class_weight"": null}",0.7324,0.7319,70.19

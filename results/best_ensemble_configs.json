@@ -1,0 +1,23 @@
+{
+  "voting": {
+    "name": "Voting_Soft_Esit (SVC+LR+RF+CNB)",
+    "voting": "soft",
+    "members": [
+      "svc",
+      "lr",
+      "rf",
+      "cnb"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "stacking": {
+    "name": "Stacking (Tam 60k, meta C=1.0)",
+    "k_val": "all",
+    "meta_C": 1.0
+  }
+}
