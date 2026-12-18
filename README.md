@@ -13,8 +13,8 @@ Türkçe Twitter verileri üzerinde **3 sınıflı duygu analizi** (`-1`: Negati
 | `TurkishTweets` | 2.341 | 0 | 794 | 3.135 |
 | **Toplam** | **10.075 (%37,6)** | **8.336 (%31,1)** | **8.419 (%31,4)** | **26.830** |
 
-* **Veri ayrımı:** `kaynak × sınıf` tabakalı **%70 Eğitim (`18.781`) / %15 Doğrulama (`4.024`) / %15 Test (`4.025`)**, sabit `seed=42`.
-* **Sıfır veri sızıntısı:** Kümeler arasında `0` ortak metin bulunur; tüm vektörleştirme ve öznitelik seçimi adımları `Pipeline` içindedir; hiperparametre, temsil ve erken durdurma (*early stopping*) kararları yalnızca doğrulama kümesinde verilmiştir.
+- **Veri ayrımı:** `kaynak × sınıf` tabakalı **%70 Eğitim (`18.781`) / %15 Doğrulama (`4.024`) / %15 Test (`4.025`)**, sabit `seed=42`.
+- **Sıfır veri sızıntısı:** Kümeler arasında `0` ortak metin bulunur; tüm vektörleştirme ve öznitelik seçimi adımları `Pipeline` içindedir; hiperparametre, temsil ve erken durdurma (*early stopping*) kararları yalnızca doğrulama kümesinde verilmiştir.
 
 ---
 
@@ -46,18 +46,18 @@ Türkçe Twitter verileri üzerinde **3 sınıflı duygu analizi** (`-1`: Negati
 
 ## 3. İstatistiksel Doğrulama (McNemar) ve XAI ile Yanlılık Giderme
 
-### İkili McNemar Testi (Exact Binomial, $\alpha = 0.05$)
-* `BERTurk (raw)` vs. `BERTurk (light_clean)`: $p = 0.9494$ (istatistiksel olarak eşdeğer).
-* `BERTurk (light_clean)` vs. `BERTurk (refined_clean)`: $p = 0.0313$ (`*`, agresif temizlik anlamlı kayıp yaratır).
-* `BERTurk (light_clean)` vs. `Stacking`: $p = 0.0054$ (`**`).
-* `BERTurk (refined_clean)` vs. `Stacking`: $p = 0.3268$ (CPU Stacking ile temizlenmiş BERTurk istatistiksel olarak farksız).
-* `Stacking` vs. `Voting`: $p = 0.0416$ (`*`); `Stacking` vs. `Logistic Regression`: $p = 6.68 \times 10^{-7}$ (`***`).
-* `Logistic Regression` vs. `LinearSVC`: $p = 0.9341$ (istatistiksel olarak eşdeğer).
+### İkili McNemar Testi (Exact Binomial, α = 0.05)
+- `BERTurk (raw)` vs. `BERTurk (light_clean)`: **`p = 0.9494`** (istatistiksel olarak eşdeğer).
+- `BERTurk (light_clean)` vs. `BERTurk (refined_clean)`: **`p = 0.0313`** (`*`, agresif temizlik anlamlı kayıp yaratır).
+- `BERTurk (light_clean)` vs. `Stacking`: **`p = 0.0054`** (`**`).
+- `BERTurk (refined_clean)` vs. `Stacking`: **`p = 0.3268`** (CPU Stacking ile temizlenmiş BERTurk istatistiksel olarak farksız).
+- `Stacking` vs. `Voting`: **`p = 0.0416`** (`*`); `Stacking` vs. `Logistic Regression`: **`p = 6.68 × 10⁻⁷`** (`***`).
+- `Logistic Regression` vs. `LinearSVC`: **`p = 0.9341`** (istatistiksel olarak eşdeğer).
 
 ### XAI ile Kaynak Kısayolu (*Shortcut Learning*) Tespiti ve Giderilmesi
 Açıklanabilirlik (XAI) analizi, Nötr (`0`) sınıfının tamamının `tweets_labeled` kaynağından gelmesi ve bu kaynaktaki tweetlerin **%53,19'unun** saat/`00` kalıbı içermesi (diğer kaynaklarda %0,04–%0,26) nedeniyle modellerin saat/sayı ifadelerini kısayol olarak kullandığını ortaya çıkarmıştır. Saat ve rakamların temizlendiği **`debiased_light`** ablasyonu sonrasında:
 
-| Model | Önce Macro F1 (`light_clean`) | Sonra Macro F1 (`debiased_light`) | Genel Fark | `tweets_labeled` 3-Sınıf M-F1 (Önce → Sonra) | McNemar $p$ |
+| Model | Önce Macro F1 (`light_clean`) | Sonra Macro F1 (`debiased_light`) | Genel Fark | `tweets_labeled` 3-Sınıf M-F1 (Önce → Sonra) | McNemar `p` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Logistic Regression | 0.7651 | 0.7609 | -0.0041 | 0.5645 → **0.5799 (+0.0154)** | 0.3097 |
 | Stacking (`Tam 60k`) | 0.7894 | 0.7774 | -0.0120 | 0.6006 → 0.5875 | 0.0036 |
@@ -68,7 +68,7 @@ Açıklanabilirlik (XAI) analizi, Nötr (`0`) sınıfının tamamının `tweets_
 ---
 
 ## 4. Depo Yapısı
-* `notebooks/turkish_sentiment_thesis_v2.ipynb`: Faz 1–5 tüm deney adımlarını uçtan uca içeren temiz Colab defteri
-* `results/`: Ön işleme ablasyonu, 9×7 temsil matrisi, hiperparametre araması, 5-katlı CV, birleşik ana tablo, McNemar, kaynak kırılımı, hata analizi örnekleri, XAI ve yanlılık giderme `.csv`/`.json` çıktıları
-* `figures/`: 300 DPI tez baskı kalitesinde karşılaştırma, hata matrisi, maliyet–başarım ve XAI grafikleri
-* *(Ham `.csv` veri kümeleri ve eğitilmiş model ağırlıkları boyut/lisans gerekçeleriyle `.gitignore` ile hariç tutulmuştur.)*
+- `notebooks/turkish_sentiment_thesis_v2.ipynb`: Faz 1–5 tüm deney adımlarını uçtan uca içeren temiz, başlıklandırılmış Colab defteri
+- `results/`: Ön işleme ablasyonu, 9×7 temsil matrisi, hiperparametre araması, 5-katlı CV, birleşik ana tablo, McNemar, kaynak kırılımı, hata analizi örnekleri, XAI ve yanlılık giderme `.csv`/`.json` çıktıları
+- `figures/`: 300 DPI tez baskı kalitesinde karşılaştırma, hata matrisi, maliyet–başarım ve XAI grafikleri
+- *(Ham `.csv` veri kümeleri ve eğitilmiş model ağırlıkları boyut/lisans gerekçeleriyle `.gitignore` ile hariç tutulmuştur.)*
