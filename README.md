@@ -68,7 +68,7 @@ Açıklanabilirlik (XAI) analizi, Nötr (`0`) sınıfının tamamının `tweets_
 ---
 
 ## 4. Depo Yapısı
-- `notebooks/turkish_sentiment_thesis_v2.ipynb`: Faz 1–5 tüm deney adımlarını uçtan uca içeren temiz, başlıklandırılmış Colab defteri
+- `notebooks/turkish_sentiment_thesis_v2.ipynb`: Faz 1–5 tüm deney adımlarını uçtan uca içeren temiz Colab defteri
 - `results/`: Ön işleme ablasyonu, 9×7 temsil matrisi, hiperparametre araması, 5-katlı CV, birleşik ana tablo, McNemar, kaynak kırılımı, hata analizi örnekleri, XAI ve yanlılık giderme `.csv`/`.json` çıktıları
 - `figures/`: 300 DPI tez baskı kalitesinde karşılaştırma, hata matrisi, maliyet–başarım ve XAI grafikleri
 - *(Ham `.csv` veri kümeleri ve eğitilmiş model ağırlıkları boyut/lisans gerekçeleriyle `.gitignore` ile hariç tutulmuştur.)*
